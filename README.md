@@ -1,6 +1,7 @@
 # 🍽️ Restaurant Revenue Prediction — Advanced ML Pipeline
 
 **Author:** Manan Verma
+
 **Project Type:** Machine Learning — Regression / Revenue Forecasting
 
 ## About
